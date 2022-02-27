@@ -7,3 +7,4 @@ TODO:
 * Add logic to use character's second ability if any
 * Add logic to build district
 * Add logic to end character's turn
+* Add place for scroll-able game log
